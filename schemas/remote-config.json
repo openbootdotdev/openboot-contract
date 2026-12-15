@@ -58,7 +58,11 @@
       "required": ["name", "desc"],
       "properties": {
         "name": { "type": "string", "minLength": 1, "maxLength": 200 },
-        "desc": { "type": "string" }
+        "desc": { "type": "string" },
+        "essential": {
+          "type": "boolean",
+          "description": "Marks a package as essential for Quick Setup; omitted when false"
+        }
       },
       "additionalProperties": false
     },
